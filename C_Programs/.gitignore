@@ -1,0 +1,11 @@
+# Ignore personal files and large stuff
+storage/
+downloads/
+*.apk
+*.zip
+*.mp4
+
+# Ignore Termux and system files
+.termux/
+.bash_history
+.ssh/storage/
